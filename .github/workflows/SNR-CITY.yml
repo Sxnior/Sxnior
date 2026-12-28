@@ -1,0 +1,33 @@
+name: SNR City
+
+# Redraws the pixel city once a day. It uses the key GitHub gives every job by itself,
+# which only works on this one page and stops working when the job ends.
+
+on:
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  redraw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - name: Redraw
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          python3 -m venv /tmp/snr
+          /tmp/snr/bin/pip install --quiet "numpy>=2,<3"
+          /tmp/snr/bin/python SNR-CITY.py
+      - name: Save the new picture
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add SNR-ART
+          git diff --cached --quiet || git commit -m "SNR City: redraw"
+          git push
