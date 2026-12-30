@@ -10,7 +10,7 @@
 <p>My background began in creative media, film production and visual storytelling, and that work is still the creative foundation for everything I make.</p>
 
 <h2><img src="SNR-ART/SNR-ICON-LOADOUT.svg" width="32" alt="" align="absmiddle"> Tools</h2>
-<p align="center"><picture><source media="(max-width: 600px)" srcset="SNR-ART/SNR-LOADOUT-PHONE.svg"><img src="SNR-ART/SNR-LOADOUT.svg" width="846" alt="Tools: React (interfaces), Next.js (websites), TypeScript (language), Vite (build tool), Phaser 3 (games), Supabase (database), Firebase (hosting), Claude (AI coding), ChatGPT (AI design), Grok Bot (AI agent), Muse (AI images), Higgsfield (AI video)."></picture></p>
+<p align="center"><picture><source media="(max-width: 600px)" srcset="SNR-ART/SNR-LOADOUT-PHONE.svg"><img src="SNR-ART/SNR-LOADOUT.svg" width="846" alt="Tools: React (interfaces), Next.js (websites), TypeScript (language), Vite (build tool), Phaser 3 (games), Supabase (database), Firebase (hosting), Xcode (iOS apps), Claude (AI coding), ChatGPT (AI design), Grok Bot (AI agent), Muse (AI images), Higgsfield (AI video), Superwhisper (AI dictation)."></picture></p>
 
 <h2><img src="SNR-ART/SNR-ICON-VAULT.svg" width="32" alt="" align="absmiddle"> Projects</h2>
 <p>The code is private. The cards show what each project does and where it's up to.</p>
