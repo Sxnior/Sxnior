@@ -19,6 +19,8 @@
 <a href="https://github.com/Sxnior/SNR-SHOWCASE#opal"><img src="SNR-ART/SNR-CARD-OPAL.svg" width="410" alt="Opal. Design skill for Claude. Gives any site, app or dashboard a frosted glass look in its own colours. Status: in use. The code is private."></a>
 <a href="https://github.com/Sxnior/SNR-SHOWCASE#mr-senior"><img src="SNR-ART/SNR-CARD-MR-SENIOR.svg" width="410" alt="MR SENIOR. Portfolio website. My work in one place: products, games, film and AI, with the story behind each. Status: coming soon. The code is private."></a>
 <a href="https://github.com/Sxnior/SNR-SHOWCASE#k-dex-kids-web"><img src="SNR-ART/SNR-CARD-K-DEX-KIDS-WEB.svg" width="410" alt="K-DEX KIDS WEB. Children&#x27;s learning site. Short videos and activities that teach children to say what they mean. Status: in development. The code is private."></a>
+<a href="https://github.com/Sxnior/SNR-SHOWCASE#snr-widget"><img src="SNR-ART/SNR-CARD-SNR-WIDGET.svg" width="410" alt="SNR WIDGET. Widget for iPhone and Mac. My GitHub streak and projects, in pixel art on my desktop. Status: in use on my Mac. The code is private."></a>
+<a href="https://github.com/Sxnior/SNR-SHOWCASE#snr-repo-radar-repo-radar"><img src="SNR-ART/SNR-CARD-SNR-REPO-RADAR.svg" width="410" alt="SNR REPO RADAR (Repo Radar). AI agent for GitHub. Finds GitHub repos that suit my projects and checks each one is real. Status: in trial. The code is private."></a>
 </p>
 
 <details open><summary><b>ROLEVYN: what's inside</b></summary>
@@ -33,18 +35,28 @@
 <details><summary><b>K-DEX KIDS WEB: what's inside</b></summary>
 <ul><li>Rows of short videos and activities</li><li>Four doors by age, from 4 to 16, plus grown-ups</li><li>A sticker book, and class lists for teachers</li><li>Nothing saved leaves the device</li></ul>
 </details>
+<details><summary><b>SNR WIDGET: what's inside</b></summary>
+<ul><li>Two designs, Squares and Rooftop, in several sizes</li><li>Shows my streak, my week and where each project is up to</li><li>Running on my Mac. The iPhone version is built but not installed yet</li><li>Reads only public GitHub pages, with no sign-in</li></ul>
+</details>
+<details><summary><b>SNR REPO RADAR (Repo Radar): what's inside</b></summary>
+<ul><li>Looks for repos that suit what I'm building, and checks each one is real</li><li>Explains the best ones in simple words</li><li>Flags security holes in the tools I use</li><li>Set up to look every week, and still in trial</li></ul>
+</details>
 
 <h2><img src="SNR-ART/SNR-ICON-GAMES.svg" width="32" alt="" align="absmiddle"> Games</h2>
 <p>Games I've worked on. The code is private here too.</p>
 <p align="center">
 <a href="https://github.com/Sxnior/SNR-SHOWCASE#k-dex-kids"><img src="SNR-ART/SNR-CARD-K-DEX-KIDS.svg" width="410" alt="K-DEX KIDS. Pixel game, made at Gentypical. Pick a hero, cross five realms and find the fragments to fix Earth. Status: in development. The code is private."></a>
-<a href="https://github.com/Sxnior/SNR-SHOWCASE#word-pop"><img src="SNR-ART/SNR-CARD-WORD-POP.svg" width="410" alt="WORD POP. Typing game for children. Type the word and it pops. The last level is your own prompt. Status: in development. The code is private."></a>
+<a href="https://github.com/Sxnior/SNR-SHOWCASE#key-smash-3d"><img src="SNR-ART/SNR-CARD-KEY-SMASH-3D.svg" width="410" alt="KEY SMASH 3D. Typing game for children. Type the word to smash its 3D letters. The last level is your own prompt. Status: in development. The code is private."></a>
+<a href="https://github.com/Sxnior/SNR-SHOWCASE#which-one-did-i-mean"><img src="SNR-ART/SNR-CARD-WHICH-ONE-DID-I-MEAN.svg" width="410" alt="WHICH ONE DID I MEAN? Describing game for children. One of the pictures is yours. Choose words until only yours fits. Status: in development. The code is private."></a>
 </p>
 <details open><summary><b>K-DEX KIDS: what's inside</b></summary>
 <ul><li>A browser adventure for players aged 7 to 12</li><li>Seven playable characters, five realms and two campaigns</li><li>Works with a keyboard, a controller or touch</li><li>A Gentypical product, still in development</li></ul>
 </details>
-<details><summary><b>WORD POP: what's inside</b></summary>
-<ul><li>Five levels, one for each part of a prompt</li><li>Age sets the words and the time</li><li>Each player keeps their own record</li><li>Stickers go into the K-DEX Kids sticker book</li></ul>
+<details><summary><b>KEY SMASH 3D: what's inside</b></summary>
+<ul><li>Five levels, one for each part of a prompt, and five picture rounds</li><li>Age sets the words and the time</li><li>Each player keeps their own record</li><li>Stickers go into the K-DEX Kids sticker book</li></ul>
+</details>
+<details><summary><b>WHICH ONE DID I MEAN?: what's inside</b></summary>
+<ul><li>Five levels, for ages 4 to 16</li><li>Play against the game or with a friend</li><li>No timer and no score</li><li>Ends in a prompt made from your clearest description</li></ul>
 </details>
 
 <p align="center"><picture><source media="(max-width: 600px)" srcset="SNR-ART/SNR-CITY-PHONE.svg"><img src="SNR-ART/SNR-CITY.svg" width="846" alt="SNR City: a pixel city where every tower is a day I built something."></picture></p>
@@ -53,7 +65,6 @@
 <ul>
 <li><b>SNR SHIELD</b>: a security toolkit and private dashboard for the apps I build. <i>In development.</i></li>
 <li><b>SNR CLOUD (SNR Skybox)</b>: a private, self-hosted library for my iPhone's photos and videos. <i>In trial.</i></li>
-<li><b>SNR REPO RADAR</b>: an agent that looks through GitHub for repos that suit my projects, checks each one is real, and puts the best in a short digest. <i>In trial.</i></li>
 <li><b>SNR CARD</b>: my virtual business card in frosted glass, to spin on screen and to scan. <i>Preview built.</i></li>
 <li><b>SNR VPN</b>: a simple pick-a-place, tap-to-connect VPN for my iPhone and Mac. <i>Research only.</i></li>
 </ul>
