@@ -21,6 +21,7 @@
 <a href="https://github.com/Sxnior/SNR-SHOWCASE#k-dex-kids-web"><img src="SNR-ART/SNR-CARD-K-DEX-KIDS-WEB.svg" width="410" alt="K-DEX KIDS WEB. Children&#x27;s learning site. Short videos and activities that teach children to say what they mean. Status: in development. The code is private."></a>
 <a href="https://github.com/Sxnior/SNR-SHOWCASE#snr-widget"><img src="SNR-ART/SNR-CARD-SNR-WIDGET.svg" width="410" alt="SNR WIDGET. Widget for iPhone and Mac. My GitHub streak and projects, in pixel art on my desktop. Status: in use on my Mac. The code is private."></a>
 <a href="https://github.com/Sxnior/SNR-SHOWCASE#snr-repo-radar-repo-radar"><img src="SNR-ART/SNR-CARD-SNR-REPO-RADAR.svg" width="410" alt="SNR REPO RADAR (Repo Radar). AI agent for GitHub. Finds GitHub repos that suit my projects and checks each one is real. Status: in trial. The code is private."></a>
+<a href="https://github.com/Sxnior/SNR-SHOWCASE#snr-saas-slipway"><img src="SNR-ART/SNR-CARD-SNR-SAAS.svg" width="410" alt="SNR SAAS (Slipway). Video skills for Claude. Builds, checks and styles launch videos made from code. Status: in use on my Mac. The code is private."></a>
 </p>
 
 <details open><summary><b>ROLEVYN: what's inside</b></summary>
@@ -40,6 +41,9 @@
 </details>
 <details><summary><b>SNR REPO RADAR (Repo Radar): what's inside</b></summary>
 <ul><li>Looks for repos that suit what I'm building, and checks each one is real</li><li>Explains the best ones in simple words</li><li>Flags security holes in the tools I use</li><li>Set up to look every week, and still in trial</li></ul>
+</details>
+<details><summary><b>SNR SAAS (Slipway): what's inside</b></summary>
+<ul><li>Three Claude skills: one builds the video, one checks it and one gives it the SNR look</li><li>Makes each video in wide and upright</li><li>Checks the wording, the reading time and every frame before a video is finished</li><li>Tested on example films so far</li></ul>
 </details>
 
 <h2><img src="SNR-ART/SNR-ICON-GAMES.svg" width="32" alt="" align="absmiddle"> Games</h2>
