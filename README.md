@@ -20,7 +20,7 @@
 <a href="https://github.com/Sxnior/SNR-SHOWCASE#mr-senior"><img src="SNR-ART/SNR-CARD-MR-SENIOR.svg" width="410" alt="MR SENIOR. Portfolio website. My work in one place: products, games, film and AI, with the story behind each. Status: coming soon. The code is private."></a>
 <a href="https://github.com/Sxnior/SNR-SHOWCASE#k-dex-kids-web"><img src="SNR-ART/SNR-CARD-K-DEX-KIDS-WEB.svg" width="410" alt="K-DEX KIDS WEB. Children&#x27;s learning site. Short videos and activities that teach children to say what they mean. Status: in development. The code is private."></a>
 <a href="https://github.com/Sxnior/SNR-SHOWCASE#snr-widget"><img src="SNR-ART/SNR-CARD-SNR-WIDGET.svg" width="410" alt="SNR WIDGET. Widget for iPhone and Mac. My GitHub streak and projects, in pixel art on my desktop. Status: in use on my Mac. The code is private."></a>
-<a href="https://github.com/Sxnior/SNR-SHOWCASE#snr-repo-radar-repo-radar"><img src="SNR-ART/SNR-CARD-SNR-REPO-RADAR.svg" width="410" alt="SNR REPO RADAR (Repo Radar). AI agent for GitHub. Finds GitHub repos that suit my projects and checks each one is real. Status: in trial. The code is private."></a>
+<a href="https://github.com/Sxnior/SNR-SHOWCASE#repo-radar"><img src="SNR-ART/SNR-CARD-REPO-RADAR.svg" width="410" alt="REPO RADAR. AI agent for GitHub. Finds GitHub repos that suit my projects and checks each one is real. Status: in use. The code is private."></a>
 <a href="https://github.com/Sxnior/SNR-SHOWCASE#snr-saas-slipway"><img src="SNR-ART/SNR-CARD-SNR-SAAS.svg" width="410" alt="SNR SAAS (Slipway). Video skills for Claude. Builds, checks and styles launch videos made from code. Status: in use on my Mac. The code is private."></a>
 </p>
 
@@ -39,8 +39,8 @@
 <details><summary><b>SNR WIDGET: what's inside</b></summary>
 <ul><li>Two designs, Squares and Rooftop, in several sizes</li><li>Shows my streak, my week and where each project is up to</li><li>Running on my Mac. The iPhone version is built but not installed yet</li><li>Reads only public GitHub pages, with no sign-in</li></ul>
 </details>
-<details><summary><b>SNR REPO RADAR (Repo Radar): what's inside</b></summary>
-<ul><li>Looks for repos that suit what I'm building, and checks each one is real</li><li>Explains the best ones in simple words</li><li>Flags security holes in the tools I use</li><li>Set up to look every week, and still in trial</li></ul>
+<details><summary><b>REPO RADAR: what's inside</b></summary>
+<ul><li>Made for my own use</li><li>Looks for repos that suit what I'm building, and checks each one is real</li><li>Has a search called Find: I type what I need and it suggests repos</li><li>Explains the best ones in simple words</li><li>Flags security holes in the tools I use</li><li>Set up to look every week</li></ul>
 </details>
 <details><summary><b>SNR SAAS (Slipway): what's inside</b></summary>
 <ul><li>Three Claude skills: one builds the video, one checks it and one gives it the SNR look</li><li>Makes each video in wide and upright</li><li>Checks the wording, the reading time and every frame before a video is finished</li><li>Tested on example films so far</li></ul>
